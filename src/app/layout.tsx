@@ -8,6 +8,9 @@ export const metadata: Metadata = {
     default: "DevScope | GitHub Profile Analytics",
     template: "%s | DevScope",
   },
+  icons: {
+    icon: "./icon.png",
+  },
   description:
     "Explore GitHub profiles, repositories, contributions, and developer activity with DevScope.",
 
